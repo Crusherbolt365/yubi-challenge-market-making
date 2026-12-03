@@ -4,7 +4,7 @@
 **Candidate Name:** Vidhan Gupta
 **Institution & Roll Identifier:** VIT Bhopal | 23BSA10043
 **GitHub Repository Link:** https://github.com/Crusherbolt365/yubi-challenge-market-making
-**Target Commit Hash:** 7d25658098436e58928b4db4cc010d4dc27eee78 (frozen content commit)
+**Target Commit Hash:** 90094d9b21c6f31381f054dab16e936062ed87e2 (frozen content commit)
 
 ## 1. Problem Definition
 A market maker earns the spread from uninformed flow but bleeds to informed/toxic flow trading ahead of moves — adverse selection. The task: quote around mid, bound inventory risk, defend against toxic flow without surrendering spread income. Success: PnL, Sharpe, markouts (the direct adverse-selection measure), hard invariants every tick.
