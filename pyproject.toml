@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-challenge"
+version = "0.1.0"
+description = "Yubi Engineering Campus Challenge — Problem 3: Adversarial Market-Making Agent"
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy==2.1.3",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest==8.3.4",
+]
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
